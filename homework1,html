@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homework 1 - النسخة الجديدة</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- رابط التخطي إلى المحتوى الرئيسي -->
+    <a href="#main-content" class="skip-link">تخطي إلى المحتوى الرئيسي</a>
+
+    <!-- عنصر التنقل -->
+    <nav>
+        <ul>
+            <li><a href="#">الرئيسية</a></li>
+            <li><a href="#">المنتجات</a></li>
+            <li><a href="#">التواصل</a></li>
+            <li><img src="logo.png" alt="Logo"></li>
+        </ul>
+    </nav>
+
+    <!-- المحتوى الرئيسي -->
+    <main id="main-content">
+
+        <h1>مرحباً بكم في الصفحة</h1>
+
+        <!-- فئة الشبكة -->
+        <div class="grid">
+            <div class="classroom">
+                <img src="image1.jpg" alt="صورة 1">
+                <p>عنصر 1</p>
+            </div>
+            <div class="classroom">
+                <img src="image2.jpg" alt="صورة 2">
+                <p>عنصر 2</p>
+            </div>
+            <div class="classroom">
+                <img src="image3.jpg" alt="صورة 3">
+                <p>عنصر 3</p>
+            </div>
+            <div class="classroom">
+                <img src="image4.jpg" alt="صورة 4">
+                <p>عنصر 4</p>
+            </div>
+        </div>
+
+        <!-- فئة Flex -->
+        <div class="flex">
+            <div class="box">عنصر A</div>
+            <div class="box">عنصر B</div>
+            <div class="box
